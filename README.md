@@ -1,6 +1,6 @@
 # Homebrew tools for displays, USB hardware, lighting and fitness equipment
 
-Install the tool for the device or file you have. All nine packages run on Apple Silicon with macOS 14 or later. PDProbe and UVCpipe also ship for x86-64 Linux. Each includes a command-line tool and an MCP server.
+Install the tool for the device or file you have. Nine native packages run on Apple Silicon with macOS 14 or later (PDProbe and UVCpipe also ship for x86-64 Linux), and DutyBench runs on macOS or Linux with Python 3.12+. Each includes a command-line tool and an MCP server.
 
 ## Try a display calculation
 
@@ -20,6 +20,7 @@ Install any entry with `brew install raydeoliveira/tap/<formula>`. The example i
 | Formula | When to use it | First command |
 |---|---|---|
 | [depthpipe](https://github.com/raydeoliveira/depthpipe) | Render a stereo pair from a 2D image and depth map. Inspect a game's built-in depth settings. | `depthpipe profile --app 1091500 --json` |
+| [dutybench](https://github.com/raydeoliveira/dutybench) | Compare firmware power profiling runs from Joulescope CSVs or current summaries. | `dutybench --describe --json` |
 | [edidsmith](https://github.com/raydeoliveira/edidsmith) | Decode a monitor's EDID and check the timings it advertises. | `edidsmith edid inspect --fixture xreal-ar-glasses --json` |
 | [ergctl](https://github.com/raydeoliveira/ergctl) | Read a Concept2 PM5 or Bluetooth FTMS trainer and export workout data. | `ergctl probe --sim --json` |
 | [glassweave](https://github.com/raydeoliveira/glassweave) | Inspect a glasses-free 3D monitor and its eye-tracking camera. | `glassweave probe --fixture samsung-odyssey-3d --json` |
