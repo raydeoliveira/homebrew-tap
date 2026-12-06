@@ -1,6 +1,6 @@
-# Homebrew tools for displays, USB hardware, lighting and fitness equipment
+# Homebrew tools for displays, USB hardware, 3D printers, lighting and fitness equipment
 
-Install the tool for the device or file you have. Nine native packages run on Apple Silicon with macOS 14 or later (PDProbe and UVCpipe also ship for x86-64 Linux), and DutyBench runs on macOS or Linux with Python 3.12+. Each includes a command-line tool and an MCP server.
+Install the tool for the device or file you have. Nine native packages run on Apple Silicon with macOS 14 or later (PDProbe and UVCpipe also ship for x86-64 Linux), DutyBench runs on macOS or Linux with Python 3.12+, and gcodeguard runs on macOS 11 or later (Apple Silicon and Intel) and on x86-64 and arm64 Linux. Each includes a command-line tool and an MCP server.
 
 ## Try a display calculation
 
@@ -23,6 +23,7 @@ Install any entry with `brew install raydeoliveira/tap/<formula>`. The example i
 | [dutybench](https://github.com/raydeoliveira/dutybench) | Compare firmware power profiling runs from Joulescope CSVs or current summaries. | `dutybench --describe --json` |
 | [edidsmith](https://github.com/raydeoliveira/edidsmith) | Decode a monitor's EDID and check the timings it advertises. | `edidsmith edid inspect --fixture xreal-ar-glasses --json` |
 | [ergctl](https://github.com/raydeoliveira/ergctl) | Read a Concept2 PM5 or Bluetooth FTMS trainer and export workout data. | `ergctl probe --sim --json` |
+| [gcodeguard](https://github.com/raydeoliveira/gcodeguard) | Check a sliced G-code file before sending it to a 3D printer: travel limits, cold extrusion, commands that rewrite stored settings. | `gcodeguard check "$(brew --prefix)/share/gcodeguard/examples/wrong-printer.gcode" --machine ender3` |
 | [glassweave](https://github.com/raydeoliveira/glassweave) | Inspect a glasses-free 3D monitor and its eye-tracking camera. | `glassweave probe --fixture samsung-odyssey-3d --json` |
 | [luxdmx](https://github.com/raydeoliveira/luxdmx) | Calculate a gel look for an RGBWW light before sending DMX over Art-Net or sACN. | `luxdmx solve --gel L201 --dim 80 --fixture aputure-600c-rgbww --json` |
 | [pdprobe](https://github.com/raydeoliveira/pdprobe) | Read USB-C Power Delivery profiles with a Power-Z KM003C or FNIRSI FNB58 meter. | `pdprobe probe --sim --json` |
