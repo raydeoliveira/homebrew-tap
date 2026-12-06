@@ -11,7 +11,7 @@ brew install raydeoliveira/tap/stereoweave
 stereoweave edid budget --width 3840 --height 1080 --hz 60 --link usbc-4lane --json
 ```
 
-StereoWeave 0.1.0 returned `"requiredGbps":6.271`, `"linkCapacityGbps":25.92` and `"fits":true` for this mode at 8 bits per component.
+StereoWeave 0.2.0 returned `"requiredGbps":6.271`, `"linkCapacityGbps":25.92` and `"fits":true` for this mode at 8 bits per component.
 
 ## Choose a tool
 
