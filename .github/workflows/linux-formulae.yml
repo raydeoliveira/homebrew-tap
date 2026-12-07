@@ -1,0 +1,41 @@
+# Installs and tests every formula with an on_linux block on Ubuntu 22.04 (glibc 2.35, the oldest the Linux builds support),
+# so a Linux url, sha256 or test block that only works on macOS fails here instead of on a user's machine.
+name: Linux formulae
+
+on:
+  push:
+    branches: [main]
+    paths: ["Formula/**", ".github/workflows/linux-formulae.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    runs-on: ubuntu-22.04
+    env:
+      HOMEBREW_NO_ANALYTICS: "1"
+      HOMEBREW_NO_AUTO_UPDATE: "1"
+      HOMEBREW_NO_INSTALL_CLEANUP: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install and test each Linux formula
+        run: |
+          eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+          brew tap raydeoliveira/tap "$GITHUB_WORKSPACE"
+          failed=""
+          for f in $(grep -l '^  on_linux do' Formula/*.rb); do
+            name="$(basename "$f" .rb)"
+            echo "::group::$name"
+            if brew install "raydeoliveira/tap/$name" && brew test "raydeoliveira/tap/$name"; then
+              echo "$name: installed and tested"
+            else
+              echo "::error::$name failed to install or test on Linux"
+              failed="$failed $name"
+            fi
+            echo "::endgroup::"
+          done
+          if [ -n "$failed" ]; then echo "Failed:$failed"; exit 1; fi

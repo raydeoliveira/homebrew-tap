@@ -1,6 +1,6 @@
 # Homebrew tools for displays, USB hardware, 3D printers, lighting and fitness equipment
 
-Install the tool for the device or file you have. Nine native packages run on Apple Silicon with macOS 14 or later (PDProbe and UVCpipe also ship for x86-64 Linux), DutyBench runs on macOS or Linux with Python 3.12+, and gcodeguard runs on macOS 11 or later (Apple Silicon and Intel) and on x86-64 and arm64 Linux. Each includes a command-line tool and an MCP server.
+Install the tool for the device or file you have. Nine native packages run on Apple Silicon with macOS 14 or later (EdidSmith, GlassWeave, LuxDMX, PDProbe, UVCpipe and xrctl also ship for x86-64 Linux), DutyBench runs on macOS or Linux with Python 3.12+, and gcodeguard runs on macOS 11 or later (Apple Silicon and Intel) and on x86-64 and arm64 Linux. Each includes a command-line tool and an MCP server.
 
 ## Try a display calculation
 
