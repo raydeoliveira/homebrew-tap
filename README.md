@@ -1,6 +1,10 @@
 # Homebrew tools for displays, USB hardware, 3D printers, lighting and fitness equipment
 
-Install the tool for the device or file you have. Nine native packages run on Apple Silicon with macOS 14 or later (EdidSmith, GlassWeave, LuxDMX, PDProbe, StereoWeave, UVCpipe and xrctl also ship for x86-64 Linux), DutyBench runs on macOS or Linux with Python 3.12+, and gcodeguard runs on macOS 11 or later (Apple Silicon and Intel) and on x86-64 and arm64 Linux. Each includes a command-line tool and an MCP server.
+Nine tools run on Apple Silicon with macOS 14 or later and on x86-64 Linux. GCodeGuard runs on macOS 11 or later (Intel and Apple Silicon) and on x86-64 and arm64 Linux. DutyBench needs Python 3.12 or later on macOS or Linux. Each tool includes a CLI and an MCP server.
+
+## Check a pair of 3D glasses
+
+[Open the stereo test](https://raydeoliveira.github.io/glassweave/) and choose the same format on the glasses. Cover one eye at a time. You should see L with your left eye and R with your right. If a circle looks oval, check the format and the player’s scaling.
 
 ## Try a display calculation
 
