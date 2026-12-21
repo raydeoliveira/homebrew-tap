@@ -1,6 +1,6 @@
 class Uvcpipe < Formula
   desc "View a UVC HDMI capture card locally and inspect CH9329 KVM devices"
-  homepage "https://github.com/raydeoliveira/uvcpipe"
+  homepage "https://www.raymonddeoliveira.com/software/uvcpipe?src=homebrew"
   version "0.3.2"
   license :cannot_represent
 
@@ -32,7 +32,7 @@ class Uvcpipe < Formula
 
       To find your HDMI capture card, run uvcpipe probe --json.
       Capture is free. Live CH9329 keyboard and mouse input costs $19 once.
-      https://www.raymonddeoliveira.com/software/uvcpipe
+      https://www.raymonddeoliveira.com/software/uvcpipe?src=homebrew
     EOS
   end
 
