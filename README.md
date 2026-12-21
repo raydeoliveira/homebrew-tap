@@ -26,7 +26,7 @@ The result includes `"tx_packets_written":0`. The preview sends no keystrokes.
 
 ## Check a pair of 3D glasses
 
-[Open the stereo test](https://raydeoliveira.github.io/glassweave/) and choose the same format on the glasses. Cover one eye at a time. You should see L with your left eye and R with your right. If a circle looks oval, check the format and the player’s scaling.
+[Open the stereo test](https://raydeoliveira.github.io/glassweave/?src=homebrew#en) and choose the same format on the glasses. Cover one eye at a time. You should see L with your left eye and R with your right. If a circle looks oval, check the format and the player’s scaling.
 
 ## Try a display calculation
 
