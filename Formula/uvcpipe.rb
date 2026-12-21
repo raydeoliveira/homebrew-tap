@@ -1,20 +1,20 @@
 class Uvcpipe < Formula
   desc "View a UVC HDMI capture card locally and inspect CH9329 KVM devices"
   homepage "https://www.raymonddeoliveira.com/software/uvcpipe?src=homebrew"
-  version "0.3.2"
+  version "0.3.3"
   license :cannot_represent
 
   on_macos do
     depends_on arch: :arm64
     depends_on macos: :sonoma
-    url "https://github.com/raydeoliveira/uvcpipe/releases/download/v0.3.2/uvcpipe-0.3.2-macos-arm64.tar.gz"
-    sha256 "3d95441ef633ebaeb0e27ed0caa4ff4d4a13b9174bfebb51a5504b362ec37342"
+    url "https://github.com/raydeoliveira/uvcpipe/releases/download/v0.3.3/uvcpipe-0.3.3-macos-arm64.tar.gz"
+    sha256 "186012446d87559b5f4e710304d4d4930e87b0dc4affb5e7a1e65e4ae8fcbb4f"
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/raydeoliveira/uvcpipe/releases/download/v0.3.2/uvcpipe-0.3.2-linux-x86_64.tar.gz"
-    sha256 "8de3df989bc605b8c061b33a4870398471df278e0383633d632f17c5444745c8"
+    url "https://github.com/raydeoliveira/uvcpipe/releases/download/v0.3.3/uvcpipe-0.3.3-linux-x86_64.tar.gz"
+    sha256 "eb8b2b0b39414441eb2d94061824d91e5bdd01b63f3726075fff0142705ae614"
   end
 
   def install
@@ -37,7 +37,7 @@ class Uvcpipe < Formula
   end
 
   test do
-    assert_match "uvcpipe 0.3.2", shell_output("#{bin}/uvcpipe --version")
+    assert_match "uvcpipe 0.3.3", shell_output("#{bin}/uvcpipe --version")
     describe_json = shell_output("#{bin}/uvcpipe --describe")
     assert_match "\"schema_version\":1", describe_json
     assert_match "\"sim\":true", shell_output("#{bin}/uvcpipe probe --sim --json")
