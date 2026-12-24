@@ -1,10 +1,10 @@
 cask "xrctl-head-tracker" do
-  version "0.2.3"
-  sha256 "2a9e0c688c83be363150139235c6b1093cc2a14de4405a35946e5c62a06c1980"
+  version "0.2.4"
+  sha256 "a3761a7f8a791b7011ca7180e67081e5e47271379249ac4664417dd295ffda6c"
 
-  url "https://github.com/raydeoliveira/xrctl/releases/download/v#{version}/xrctl-Head-Tracker-#{version}-macos-arm64.zip"
+  url "https://github.com/raydeoliveira/xrctl/releases/download/v0.2.3/xrctl-Head-Tracker-#{version}-macos-arm64.zip"
   name "xrctl Head Tracker"
-  desc "Send head angles from a camera or AR glasses to OpenTrack"
+  desc "Head tracking for X-Plane and OpenTrack with a camera or AR glasses"
   homepage "https://github.com/raydeoliveira/xrctl#xrctl-head-tracker-mac-app"
 
   depends_on arch: :arm64

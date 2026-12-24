@@ -49,7 +49,7 @@ These tools also come as apps with a window. They need an Apple Silicon Mac with
 | [Ergctl Bridge](https://github.com/raydeoliveira/ergctl#ergctl-bridge-mac-app) | Share a Bluetooth trainer's or rower's numbers with a second app. | Free | `brew install --cask raydeoliveira/tap/ergctl-bridge` |
 | [GCodeGuard](https://github.com/raydeoliveira/gcodeguard#gcodeguard-for-mac) | Check G-code files against several 3D printers. | Free | `brew install --cask raydeoliveira/tap/gcodeguard-app` |
 | [StereoWeave Viewer](https://github.com/raydeoliveira/stereoweave#stereoweave-viewer-mac-app) | Show an enlarged live copy of one window. | Free | `brew install --cask raydeoliveira/tap/stereoweave-viewer` |
-| [xrctl Head Tracker](https://github.com/raydeoliveira/xrctl#xrctl-head-tracker-mac-app) | Send head angles from the camera or AR glasses to OpenTrack. | Camera free, glasses $19 | `brew install --cask raydeoliveira/tap/xrctl-head-tracker` |
+| [xrctl Head Tracker](https://github.com/raydeoliveira/xrctl#xrctl-head-tracker-mac-app) | Look around in X-Plane or OpenTrack with the camera or AR glasses. | Camera free, glasses $19 | `brew install --cask raydeoliveira/tap/xrctl-head-tracker` |
 
 Apple has not notarized these apps, so macOS blocks the first launch. Open the app once, then choose **Open Anyway** under **System Settings → Privacy & Security**.
 
