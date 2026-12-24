@@ -39,6 +39,19 @@ stereoweave edid budget --width 3840 --height 1080 --hz 60 --link usbc-4lane --j
 
 StereoWeave returned `"requiredGbps":6.271`, `"linkCapacityGbps":25.92` and `"fits":true` for this mode at 8 bits per component.
 
+## Mac apps
+
+These tools also come as apps with a window. They need an Apple Silicon Mac with macOS 14 or later.
+
+| App | What it does | Price | Install |
+|---|---|---|---|
+| [EdidSmith](https://github.com/raydeoliveira/edidsmith#edidsmith-for-mac) | Read a display's EDID and check a signal against the cable. | Free | `brew install --cask raydeoliveira/tap/edidsmith-app` |
+| [Ergctl Bridge](https://github.com/raydeoliveira/ergctl#ergctl-bridge-mac-app) | Share a Bluetooth trainer's or rower's numbers with a second app. | Free | `brew install --cask raydeoliveira/tap/ergctl-bridge` |
+| [GCodeGuard](https://github.com/raydeoliveira/gcodeguard#gcodeguard-for-mac) | Check G-code files against several 3D printers. | Free | `brew install --cask raydeoliveira/tap/gcodeguard-app` |
+| [xrctl Head Tracker](https://github.com/raydeoliveira/xrctl#xrctl-head-tracker-mac-app) | Send head angles from the camera or AR glasses to OpenTrack. | Camera free, glasses $19 | `brew install --cask raydeoliveira/tap/xrctl-head-tracker` |
+
+Apple has not notarized these apps, so macOS blocks the first launch. Open the app once, then choose **Open Anyway** under **System Settings → Privacy & Security**.
+
 ## Choose a tool
 
 Install any entry with `brew install raydeoliveira/tap/<formula>`. The example in each row runs locally without attached hardware. Follow the product link for supported devices, paid features and MCP setup.
@@ -58,4 +71,4 @@ Install any entry with `brew install raydeoliveira/tap/<formula>`. The example i
 | [uvcpipe](https://www.raymonddeoliveira.com/software/uvcpipe?src=homebrew) | View HDMI from a USB capture card in a local MJPEG viewer. | `uvcpipe probe --sim --json` |
 | [xrctl](https://www.raymonddeoliveira.com/software?src=homebrew#xrctl) | Inspect AR glasses profiles and the display modes and sensors each profile defines. | `xrctl probe --fixture xreal-air --json` |
 
-To remove a tool installed from this tap, run `brew uninstall raydeoliveira/tap/<formula>`. For free and Pro editions, see the [software catalog and pricing](https://www.raymonddeoliveira.com/software?src=homebrew).
+To remove a tool installed from this tap, run `brew uninstall raydeoliveira/tap/<formula>`. For an app, run `brew uninstall --cask raydeoliveira/tap/<app>`. For free and Pro editions, see the [software catalog and pricing](https://www.raymonddeoliveira.com/software?src=homebrew).
