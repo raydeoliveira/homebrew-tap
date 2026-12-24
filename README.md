@@ -45,6 +45,7 @@ These tools also come as apps with a window. They need an Apple Silicon Mac with
 
 | App | What it does | Price | Install |
 |---|---|---|---|
+| [DepthPipe Cinema](https://github.com/raydeoliveira/depthpipe#depthpipe-cinema-mac-app) | Turn an ordinary movie into 3D offline. | Red/cyan free, other formats $29 | `brew install --cask raydeoliveira/tap/depthpipe-cinema` |
 | [EdidSmith](https://github.com/raydeoliveira/edidsmith#edidsmith-for-mac) | Read a display's EDID and check a signal against the cable. | Free | `brew install --cask raydeoliveira/tap/edidsmith-app` |
 | [Ergctl Bridge](https://github.com/raydeoliveira/ergctl#ergctl-bridge-mac-app) | Share a Bluetooth trainer's or rower's numbers with a second app. | Free | `brew install --cask raydeoliveira/tap/ergctl-bridge` |
 | [GCodeGuard](https://github.com/raydeoliveira/gcodeguard#gcodeguard-for-mac) | Check G-code files against several 3D printers. | Free | `brew install --cask raydeoliveira/tap/gcodeguard-app` |
