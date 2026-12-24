@@ -49,6 +49,7 @@ These tools also come as apps with a window. They need an Apple Silicon Mac with
 | [EdidSmith](https://github.com/raydeoliveira/edidsmith#edidsmith-for-mac) | Read a display's EDID and check a signal against the cable. | Free | `brew install --cask raydeoliveira/tap/edidsmith-app` |
 | [Ergctl Bridge](https://github.com/raydeoliveira/ergctl#ergctl-bridge-mac-app) | Share a Bluetooth trainer's or rower's numbers with a second app. | Free | `brew install --cask raydeoliveira/tap/ergctl-bridge` |
 | [GCodeGuard](https://github.com/raydeoliveira/gcodeguard#gcodeguard-for-mac) | Check G-code files against several 3D printers. | Free | `brew install --cask raydeoliveira/tap/gcodeguard-app` |
+| [GlassWeave Vista](https://github.com/raydeoliveira/glassweave#glassweave-vista-mac-app) | Turn a photo into a live wallpaper with depth. | Free, camera tracking $29 | `brew install --cask raydeoliveira/tap/glassweave-vista` |
 | [StereoWeave Viewer](https://github.com/raydeoliveira/stereoweave#stereoweave-viewer-mac-app) | Show an enlarged live copy of one window. | Free | `brew install --cask raydeoliveira/tap/stereoweave-viewer` |
 | [xrctl Head Tracker](https://github.com/raydeoliveira/xrctl#xrctl-head-tracker-mac-app) | Look around in X-Plane or OpenTrack with the camera or AR glasses. | Camera free, glasses $19 | `brew install --cask raydeoliveira/tap/xrctl-head-tracker` |
 
