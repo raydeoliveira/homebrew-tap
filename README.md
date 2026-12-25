@@ -61,7 +61,7 @@ Install any entry with `brew install raydeoliveira/tap/<formula>`. The example i
 
 | Formula | When to use it | First command |
 |---|---|---|
-| [archivist-harness](https://github.com/raydeoliveira/archivist-harness) | Evidence-first AI genealogy CLI and local MCP server: 3x paleography freeze gating, GEDCOM undo firewall, and multi-script archive playbooks. | `archivist --describe --json` |
+| [archivist-harness](https://github.com/raydeoliveira/archivist-harness) | Family history research with AI models: checks before risky steps, finds probable errors in a family tree, and keeps a log of readings. CLI and local MCP server. | `archivist playbook start_here` |
 | [depthpipe](https://www.raymonddeoliveira.com/software?src=homebrew#depthpipe) | Render a stereo pair from a 2D image and depth map. Inspect a game's built-in depth settings. | `depthpipe profile --app 1091500 --json` |
 | [dutybench](https://www.raymonddeoliveira.com/software?src=homebrew#dutybench) | Compare firmware power profiling runs from Joulescope CSVs or current summaries. | `dutybench --describe --json` |
 | [edidsmith](https://www.raymonddeoliveira.com/software?src=homebrew#edidsmith) | Decode a monitor's EDID and check the timings it advertises. | `edidsmith edid inspect --fixture xreal-ar-glasses --json` |
