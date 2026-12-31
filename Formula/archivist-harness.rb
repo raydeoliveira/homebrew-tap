@@ -5,6 +5,7 @@ class ArchivistHarness < Formula
   sha256 "a5a045a1408b892208448ff586cf2555dad07b86c6b3cac1a685f1b1f2d10d73"
   version "0.3.5"
   license "MIT"
+  revision 1
 
   depends_on "python@3.12"
 
@@ -13,11 +14,11 @@ class ArchivistHarness < Formula
     doc.install "README.md", "LICENSE", "SECURITY.md", "CHANGELOG.md", "SKILL.md", "llms.txt"
     (bin/"archivist").write <<~EOS
       #!/bin/bash
-      exec "#{Formula["python@3.12"].opt_bin}/python3" -B -c "import sys; sys.path.insert(0, '#{libexec}'); from archivist_harness.cli import main; raise SystemExit(main())" "$@"
+      exec "#{Formula["python@3.12"].opt_bin}/python3.12" -B -c "import sys; sys.path.insert(0, '#{libexec}'); from archivist_harness.cli import main; raise SystemExit(main())" "$@"
     EOS
     (bin/"archivist-mcp").write <<~EOS
       #!/bin/bash
-      exec "#{Formula["python@3.12"].opt_bin}/python3" -B "#{libexec}/tools/archivist_mcp.py" "$@"
+      exec "#{Formula["python@3.12"].opt_bin}/python3.12" -B "#{libexec}/tools/archivist_mcp.py" "$@"
     EOS
     chmod 0755, bin/"archivist"
     chmod 0755, bin/"archivist-mcp"
